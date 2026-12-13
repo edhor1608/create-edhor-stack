@@ -2,12 +2,18 @@
 
 Scaffold opinionated Bun + Turborepo monorepo projects with interactive prompts.
 
+> [!WARNING]
+> With version 0.1.2, pressing Escape or Ctrl+C at the overwrite prompt can delete the existing directory. Choose **No** to keep your files. Always start with a new directory name.
+
 ## Quick Start
 
 ```bash
-bunx create-edhor-stack my-app
-# or
-npx create-edhor-stack my-app
+git clone https://github.com/edhor1608/create-edhor-stack.git
+cd create-edhor-stack
+bun install --frozen-lockfile
+bun run build
+cd ..
+node create-edhor-stack/dist/index.js my-app
 ```
 
 ## What You Get
