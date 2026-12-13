@@ -21,7 +21,7 @@ async function main() {
       initialValue: false,
     });
 
-    if (!overwrite) {
+    if (overwrite !== true) {
       p.cancel("Setup cancelled.");
       return;
     }
